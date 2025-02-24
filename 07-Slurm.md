@@ -208,10 +208,10 @@ After this you can have similar bash commands, but now instead of having just on
 #SBATCH --mail-user=abc@northwestern.edu
 #SBATCH --mail-type=FAIL
 
-cd ~
-
 IFS=$'\n' read -d '' -r -a input_args < list.txt
 library=${input_args[$SLURM_ARRAY_TASK_ID]}
+
+cd ~
 
 # Trim reads
 /projects/p30002/Applications/fastp \

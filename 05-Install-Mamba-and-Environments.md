@@ -14,6 +14,7 @@ For a nice introduction to the basic functionality and commands of Mamba/Conda (
 ### Step 0 [OPTIONAL] - Download and install mamba or micromamba on your own computer:
 <summary><i>Click here for instructions on local mamba installation</i></summary>
 <details>
+
 >If you ever find yourself wanting to run analyses on your own computer or a local workstation, you should install Mamba locally. You can either use [micromamba](https://mamba.readthedocs.io/en/latest/installation/micromamba-installation.html) which is a very stippped down, easy to install, and fast version of Mamba, or the [full Mamba](https://mamba.readthedocs.io/en/latest/installation/mamba-installation.html). 
 >
 >**Do not install both micromamba and mamba! Pick one or the other.** 
@@ -29,6 +30,7 @@ For a nice introduction to the basic functionality and commands of Mamba/Conda (
 >```
 >
 >Full Mamba/Conda installation instructions can be found [on GitHub](https://github.com/conda-forge/miniforge). This is a totally reasonable approach as it is more fully functioned than micromamba. 
+
 </details>
 
 ### Step 1 - Set up Mamba on Quest

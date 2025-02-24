@@ -34,7 +34,7 @@ In this section we'll produce a consensus sequence for a viral genome sequence g
 In this example we'll perform alignment and variant calling of a SARS-CoV-2 viral genome.
 
 
-## Step 1 - Align reads to reference 
+## Step 1A - Align short (Illumina) reads to reference 
 
 Align reads to the reference sequence using `bwa mem` and use `samtools view` and `samtools sort` to generate a sorted alignment file in the bam binary format. We're going to use piping (the `|` character) to send the output of one command directly into the input of the next command. This saves storage space and time. Just don't forget to include the `-` dash character in the next command to let the program know to expect its input to come from the previous command. The last command `samtools index` creates a small index file (ending with `.bai`) that needs to be with the bam file in order for other programs to access it.
 
@@ -76,8 +76,34 @@ See the samtools manual <http://www.htslib.org/doc/samtools.html> for more detai
 
 File | Description
 --- | ---
-COV1650_sorted.bam | Alignment file in bam binary format
-COV1650_sorted.bam.bai | Alignment index file
+cov_ws_01_sorted.bam | Alignment file in bam binary format
+cov_ws_01_sorted.bam.bai | Alignment index file
+
+## Step 1B - Align long (Nanopore) reads to reference
+
+If you are using long reads generated on the Nanopore sequencer this first step is fairly similar to using short reads, but we will use `minimap2` instead of `bwa` to do the alignment. 
+
+```Shell
+minimap2 \
+  -x map-ont -a \
+  /projects/p30002/artic-ncov2019/primer_schemes/nCoV-2019/V5.3.2/SARS-CoV-2.reference.fasta \
+  /projects/b1042/OzerLab/workshop/covid/workshop_reads/cov_nanopore.fastq.gz > cov_nanopore.sam
+
+samtools view -bS -F 4 cov_nanopore.sam > cov_nanopore.bam
+
+samtools sort -o cov_nanopore_sorted.bam cov_nanopore.bam
+
+samtools index cov_nanopore_sorted.bam
+```
+
+**Settings**
+Setting | Description
+--- | ---
+`-a` | Output SAM-formatted file
+`-x map-ont` | Preset for nanopore alignments
+
+>[!NOTE]
+> The `map-ont` setting was optimized for alignment of older, more error-prone nanopore reads against a reference. These reads were generated using an older R9.4.1 flowcell. Newer nanopore flowcells and basecallers are much more accurate. When aligning reads produced using R10.4.1 flowcells with high- or super-accuracy basecalling, you'll most likely use the `lr:hq` setting instead.
 
 ## Step 2 - Trim primers
 
