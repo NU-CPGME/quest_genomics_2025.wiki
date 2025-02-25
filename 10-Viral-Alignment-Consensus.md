@@ -113,10 +113,10 @@ Trim amplification primers from the reads in the alignment using iVar.
 
 ```Shell
 ivar trim \
-	-q 20 \
-	-i cov_ws_01_sorted.bam \
-	-b /projects/p30002/artic-ncov2019/primer_schemes/nCoV-2019/V5.3.2/SARS-CoV-2.scheme.bed \
-	-p cov_ws_01.trimmed
+    -q 20 \
+    -i cov_ws_01_sorted.bam \
+    -b /projects/p30002/artic-ncov2019/primer_schemes/nCoV-2019/V5.3.2/SARS-CoV-2.scheme.bed \
+    -p cov_ws_01.trimmed
 samtools sort -o cov_ws_01.trimmed_sorted.bam cov_ws_01.trimmed.bam
 samtools index cov_ws_01.trimmed_sorted.bam
 ```
