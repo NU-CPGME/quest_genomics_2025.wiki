@@ -137,7 +137,8 @@ perl /projects/p30002/Scripts/fastq_stats.pl -p GAS_trimmed_paired > GAS.read_st
 Now we'll generate a _de novo_ whole genome assembly from our trimmed reads. For this we'll use the assembler [SPAdes](https://cab.spbu.ru/software/spades/) ([Github site](https://github.com/ablab/spades)).  
 
 
-<img src="images/warn.png" width="25"> This step takes too many resources and is too slow to do in the login node. We'll submit a batch script for this instead.
+> [!WARNING] 
+> This step takes too many resources and is too slow to do in the login node. We'll submit a batch script for this instead.
 
 ```
 nano spades.sh
