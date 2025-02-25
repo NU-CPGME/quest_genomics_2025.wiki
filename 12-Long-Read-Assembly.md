@@ -61,15 +61,15 @@ grep ">" KP_nanopore.raven.fasta
 
 Output of above command:
 
+> [!NOTE]
+> Raven's algorithm is non-deterministic so your output may look a bit different than this.
+
 ```
 >Utg1568 LN:i:46600 RC:i:9 XO:i:1
 >Utg1574 LN:i:9286 RC:i:19 XO:i:1
 >Utg1576 LN:i:74878 RC:i:10 XO:i:1
 >Utg1578 LN:i:5589041 RC:i:738 XO:i:1
 ```
-
-> [!NOTE]
-> Raven's algorithm is non-deterministic so your output may look a bit different than this.
 
 Header field  |  Interpretation
 --- | ---
@@ -131,6 +131,9 @@ perl /projects/p30002/Scripts/fasta_list.pl KP_nanopore_medaka/consensus.fasta
 
 Output of above command:
 
+> [!NOTE]
+> Again, your output may look a bit different than this.
+
 ```
 id	length	pct_gc	num_gap
 Utg1578	5589050	57.2	0
@@ -138,9 +141,6 @@ Utg1576	74885	54.0	0
 Utg1574	9294	55.2	0
 Utg1568	46614	52.8	0
 ```
-
-> [!NOTE]
-> Again, your output may look a bit different than this.
 
 As you can see, the lengths of the sequences changed a bit after polishing. 
 
@@ -194,15 +194,15 @@ grep ">" dnaapler/dnaapler_reoriented.fasta
 
 Output of above command:
 
+> [!NOTE]
+> Again, your output may look a bit different what is above.
+
 ```
 >Utg1578 rotated=True rotated_gene=dnaA
 >Utg1576 rotated=True rotated_gene=repA
 >Utg1574 rotated=True
 >Utg1568 rotated=True rotated_gene=repA
 ```
-
-> [!NOTE]
-> Again, your output may look a bit different what is above.
 
 More detail about what dnaapler did can be found in the `dnaapler/dnaapler_all_reorientation_summary.tsv` file. 
 
