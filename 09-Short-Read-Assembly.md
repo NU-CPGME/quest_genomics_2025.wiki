@@ -225,7 +225,7 @@ perl /projects/p30002/Scripts/assembly_qc_filter.pl \
     -c GAS_fcsadaptor/contigs_fixed.fasta \
     -1 GAS_trimmed_paired_1.fastq.gz \
     -2 GAS_trimmed_paired_2.fastq.gz \
-    -m 5 -l 200 -t 24 \
+    -m 5 -l 200 -t 1 \
     -p /projects/p30002/Scripts/phiX.fasta \
     -x 98 -o GAS > GAS.qc_filter_stats.txt
 ```
