@@ -34,19 +34,19 @@ You can use rsync to move files and directories on your own computer. If you wan
 Transferring all reads files in a directory on your computer into a directory on Quest:
 
 ```
-rsync -a -L --progress /home/reads/*.fastq.gz abc123@quest.it.northwestern.edu:/projects/b1042/OzerLab/reads_test/
+rsync -a -L --progress /home/reads/*.fastq.gz abc123@quest.it.northwestern.edu:"/projects/b1042/OzerLab/reads_test/"
 ```
 
 Downloading all fasta files in directory on Quest into the current folder on your computer (i.e. a period `.` to indicate the current working directory from which you are running the `rsync` command):
 
 ```
-rsync -a -L --progress abc123@quest.it.northwestern.edu:/projects/b1042/OzerLab/results/*.fasta .
+rsync -a -L --progress abc123@quest.it.northwestern.edu:"/projects/b1042/OzerLab/results/*.fasta" .
 ```
 
 Moving the entire directory from Quest to your computer:
 
 ```
-rsync -a -L --progress <abc123@quest.it.northwestern.edu:/projects/b1042/OzerLab/results .
+rsync -a -L --progress <abc123@quest.it.northwestern.edu:"/projects/b1042/OzerLab/results" .
 ```
 
 *NOTE FOR QUEST*: You cannot access an external server using rsync on Quest (or at least I haven't figured out how to do it). You should always run rync in a terminal on your own computer whether transferring to or from Quest.

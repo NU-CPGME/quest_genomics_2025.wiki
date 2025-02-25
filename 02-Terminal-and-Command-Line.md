@@ -3,15 +3,6 @@
 *Egon A. Ozer, MD PhD (<e-ozer@northwestern.edu>)*  
 *Ramon Lorenzo Redondo, PhD (<ramon.lorenzo@northwestern.edu>)* 
 
-
-# Terminal <img src="images/terminal_mac.png" width="50"/>   
-
-This is the application that is used to access programs that are primarily text-based (as opposed to graphical or point-and-click). This is required to install and run much of the software we will be using in this workshop. 
-
-To access the Terminal in Lubuntu, click the bird in the bottom left corner of the screen, then click System Tools --> QTerminal.
-
-<img src="images/lubuntu_terminal.png" /> 
-
 ---
 
 # Section 1 - Basic command line functions

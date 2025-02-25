@@ -15,7 +15,11 @@ File browsers allow you to access and browse remote filesystems (like Quest) and
 
 <img src="images/95988_filezilla_icon.png" width="40">[FileZilla](https://filezilla-project.org/) (This one is free)
 
-### Step 1.B - Terminal replacement for Mac
+### Step 1.B.a - Terminal for PC
+
+If you have Windows 11, you can use the Windows Terminal (wt) or [PuTTY](https://www.putty.org/) 
+
+### Step 1.B.b - Terminal replacement for Mac
 
 The built-in terminal program for Windows11 and above (wt) is pretty good, but the default Mac teriminal (Terminal) is a bit bare bones. If you want more features and customizability, I'd recommend using iTerm2 for Mac instead:
 

@@ -8,12 +8,36 @@
 ### Set up ssh key on your computer to log in to Quest without a password
 
 Enter these commands in a terminal on your own computer, <b>NOT while logged into Quest</b>:  
-(Replace `<netid>` with your own NetID)
 
 ```
 ssh-keygen -t rsa -b 4096
+```
+
+If you are on a **Mac or Linux** computer, you can use the command below to send your ssh public key to Quest
+
+> [!NOTE]
+> Replace `<netid>` with your own NetID in the command below
+
+
+```
 ssh-copy-id <netid>@quest.it.northwestern.edu
 ```
+
+On a **Windows PC**, you'll have to manually copy your key onto Quest. 
+
+The location of where your key was saved should have been shown when you created the key using `ssh-keygen`, probably something like `C:\Users\<your id>/.ssh/id_rsa`. 
+
+1. Navigate to that folder and open the `id_rsa.pub` file (**NOT** the `id_rsa` file).
+2. Copy the contents of the `id_rsa.pub` file
+3. Log into Quest
+4. Use `nano` to open the `authorized_keys` file: 
+
+> ```
+> nano ~/.ssh/authorized_keys
+> ```
+5. There may be other keys in there. That's OK. Just paste the key you copied from your computer into this file. 
+6. Save and close nano
+7. Log out of Quest and log back in again. 
 
 ---
 
