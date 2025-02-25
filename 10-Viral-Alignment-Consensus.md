@@ -151,33 +151,33 @@ _Command 3.1_: Generate pileup file
 
 ```Shell
 samtools mpileup \
-	-aa \
-	-A \
-	-d 0 \
-	-Q 0 \
-	--reference /projects/p30002/artic-ncov2019/primer_schemes/nCoV-2019/V5.3.2/SARS-CoV-2.reference.fasta  \
-	cov_ws_01.trimmed_sorted.bam \
-	> cov_ws_01.pileup.txt
+    -aa \
+    -A \
+    -d 0 \
+    -Q 0 \
+    --reference /projects/p30002/artic-ncov2019/primer_schemes/nCoV-2019/V5.3.2/SARS-CoV-2.reference.fasta  \
+    cov_ws_01.trimmed_sorted.bam \
+    > cov_ws_01.pileup.txt
 ```
 
 _Command 3.2_: Call variants based on pileup output
 
 ```Shell
 ivar variants \
-	-p cov_ws_01.variants \
-	-t 0.03 \
-	< cov_ws_01.pileup.txt
+    -p cov_ws_01.variants \
+    -t 0.03 \
+    < cov_ws_01.pileup.txt
 ```
 
 _Command 3.3_: Generate consenus sequence based on pileup output
 
 ```Shell
 ivar consensus \
-	-m 10 \
-	-q 20 \
-	-t 0 \
-	-p cov_ws_01.consensus \
-	< cov_ws_01.pileup.txt
+    -m 10 \
+    -q 20 \
+    -t 0 \
+    -p cov_ws_01.consensus \
+    < cov_ws_01.pileup.txt
 ```
 **Settings**
 
