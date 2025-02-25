@@ -70,7 +70,7 @@ Sometimes what we think we're sequencing isn't what we actually get. This can be
 ```
 export KRAKEN_DEFAULT_DB="/projects/p30002/Applications/kraken-1.0/minikraken_20171019_8GB"
 kraken \
-    --preload --threads 12 --fastq-input --gzip-compressed \
+    --preload --threads 1 --fastq-input --gzip-compressed \
     --paired GAS_ds_1.fastq.gz GAS_ds_2.fastq.gz \
     | kraken-report - > GAS.kraken_report.txt
 ```
