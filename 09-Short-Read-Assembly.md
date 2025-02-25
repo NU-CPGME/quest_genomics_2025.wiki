@@ -287,7 +287,7 @@ Make a new folder and add the example sequence list to it.
 ```Shell
 mkdir assembly_batch
 
-cd assembly_patch
+cd assembly_batch
 
 # Copy the list of file prefixes
 cp /projects/b1042/OzerLab/workshop/bacteria_assembly/workshop_reads/batch/list.txt .
